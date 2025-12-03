@@ -12,6 +12,10 @@ export const StyledButton = styled.button<Pick<ButtonProps, "color">>`
   cursor: pointer;
   transition: all 0.1s ease;
   width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
 
   ${({ color }) =>
     color === "primary" &&
@@ -31,7 +35,7 @@ export const StyledButton = styled.button<Pick<ButtonProps, "color">>`
       color: ${theme.colors.background};
 
       &:hover {
-        background-color: #0a0a0a;
+        background-color: ${theme.colors.secondary};
       }
     `}
 
@@ -39,12 +43,11 @@ export const StyledButton = styled.button<Pick<ButtonProps, "color">>`
     (color === "hollow" || disabled === true) &&
     css`
       background-color: transparent;
-      color: #0e0e0eaf;
-      border: 1px solid #0e0e0e25;
-      cursor: no-drop;
+      color: ${theme.colors.secondary};
+      border: 1px solid ${theme.colors.secondary};
 
       &:hover {
-        background-color: rgba(0, 0, 0, 0.05);
+        background-color: ${theme.colors.secondary}05;
       }
     `}
 `;

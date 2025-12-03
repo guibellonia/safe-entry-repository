@@ -13,7 +13,7 @@ export const ContactContainer = styled.div`
   align-items: center;
   justify-content: flex-start;
   gap: 2rem;
-  padding: 2rem 1rem;
+  padding: 2rem 1rem 4rem 1rem;
   @media ${theme.media.tablet} {
     min-height: 80dvh;
   }

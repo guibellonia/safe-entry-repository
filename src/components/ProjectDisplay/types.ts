@@ -5,7 +5,7 @@ export interface TabItemType {
     src: string;
   };
   description: string;
-  icon: React.ReactNode;
+  icon: React.ReactNode | null;
 }
 
 export interface ProjectDisplayProps {

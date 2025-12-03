@@ -1,6 +1,8 @@
 "use client";
 import Image from "next/image";
 import { useMediaQuery } from "react-responsive";
+import { usePathname } from "next/navigation";
+import Link from "next/link";
 import {
   ItemList,
   MobileItemList,
@@ -14,6 +16,8 @@ import { useState } from "react";
 
 export default function Navbar() {
   const isMobile = useMediaQuery({ query: "(max-width: 768px)" });
+  const pathname = usePathname();
+  const isProjectPage = pathname?.startsWith("/projects/");
 
   const [isOpen, setIsOpen] = useState(false);
 
@@ -28,12 +32,24 @@ export default function Navbar() {
   return (
     <NavbarWrapper>
       <StyledNavbarContainer>
-        <Image
-          src={"/images/logo-typed.svg"}
-          height={64}
-          width={64}
-          alt=""
-        />
+        {isProjectPage ? (
+          <Link href="/">
+            <Image
+              src={"/images/logo-typed.svg"}
+              height={64}
+              width={64}
+              alt=""
+              style={{ cursor: "pointer" }}
+            />
+          </Link>
+        ) : (
+          <Image
+            src={"/images/logo-typed.svg"}
+            height={64}
+            width={64}
+            alt=""
+          />
+        )}
         {isMobile && (
           <Icon
             icon="mdi-light:menu"
@@ -44,35 +60,51 @@ export default function Navbar() {
         )}
         {!isMobile && (
           <ItemList>
-            <StyledListItem onClick={() => handleNavigateToSection("inicio")}>
-              Início
-            </StyledListItem>
-            <StyledListItem onClick={() => handleNavigateToSection("projetos")}>
-              Projetos
-            </StyledListItem>
-            <StyledListItem onClick={() => handleNavigateToSection("time")}>
-              Time
-            </StyledListItem>
-            <StyledListItem onClick={() => handleNavigateToSection("contato")}>
-              Contato
-            </StyledListItem>
+            {isProjectPage ? (
+              <Link href="/" style={{ textDecoration: "none" }}>
+                <StyledListItem>Início</StyledListItem>
+              </Link>
+            ) : (
+              <>
+                <StyledListItem onClick={() => handleNavigateToSection("inicio")}>
+                  Início
+                </StyledListItem>
+                <StyledListItem onClick={() => handleNavigateToSection("projetos")}>
+                  Projetos
+                </StyledListItem>
+                <StyledListItem onClick={() => handleNavigateToSection("time")}>
+                  Time
+                </StyledListItem>
+                <StyledListItem onClick={() => handleNavigateToSection("contato")}>
+                  Contato
+                </StyledListItem>
+              </>
+            )}
           </ItemList>
         )}
       </StyledNavbarContainer>
       {isMobile && isOpen && (
         <MobileItemList>
-          <StyledMobileListItem onClick={() => handleNavigateToSection("inicio")}>
-            Início
-          </StyledMobileListItem>
-          <StyledMobileListItem onClick={() => handleNavigateToSection("projetos")}>
-            Projetos
-          </StyledMobileListItem>
-          <StyledMobileListItem onClick={() => handleNavigateToSection("time")}>
-            Time
-          </StyledMobileListItem>
-          <StyledMobileListItem onClick={() => handleNavigateToSection("contato")}>
-            Contato
-          </StyledMobileListItem>
+          {isProjectPage ? (
+            <Link href="/" style={{ textDecoration: "none" }}>
+              <StyledMobileListItem>Início</StyledMobileListItem>
+            </Link>
+          ) : (
+            <>
+              <StyledMobileListItem onClick={() => handleNavigateToSection("inicio")}>
+                Início
+              </StyledMobileListItem>
+              <StyledMobileListItem onClick={() => handleNavigateToSection("projetos")}>
+                Projetos
+              </StyledMobileListItem>
+              <StyledMobileListItem onClick={() => handleNavigateToSection("time")}>
+                Time
+              </StyledMobileListItem>
+              <StyledMobileListItem onClick={() => handleNavigateToSection("contato")}>
+                Contato
+              </StyledMobileListItem>
+            </>
+          )}
         </MobileItemList>
       )}
     </NavbarWrapper>

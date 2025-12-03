@@ -87,7 +87,7 @@ export default function ContactForm() {
       <TitleWrapper>
         <StyledTitle>Contate-nos</StyledTitle>
         <StyledSubtitle>
-          Entre em contato conosco através do nosso e-mail!
+          Quer conversar sobre nossos projetos ou tem alguma ideia para a Expotech? Entre em contato com a gente!
         </StyledSubtitle>
       </TitleWrapper>
       <FormWrapper onSubmit={handleSubmit}>

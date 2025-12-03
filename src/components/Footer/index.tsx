@@ -53,8 +53,7 @@ export default function Footer() {
             height={64}
           />
           <Moto>
-            Construindo soluções de hoje, ao infinito e além — Junte-se a nós e
-            tenha seu negócio nas estrelas!
+            Equipe de desenvolvimento da faculdade que cria projetos para apresentar na Expotech desde 2023
           </Moto>
         </Brand>
 
@@ -72,6 +71,12 @@ export default function Footer() {
                 Início
               </StyledLink>
               <StyledLink
+                href="https://fourcoding.com/projects/remedin"
+                rel="noreferrer"
+              >
+                Remedin
+              </StyledLink>
+              <StyledLink
                 href="https://fourcoding.com/projects/safe-entry"
                 rel="noreferrer"
               >
@@ -85,7 +90,7 @@ export default function Footer() {
               </StyledLink>
             </StyledLinksWrapper>
           </Column>
-          <Column>
+          {/* <Column>
             <StyledText>
               <Mail size={18} />
               Contato
@@ -95,7 +100,7 @@ export default function Footer() {
                 four4coding@gmail.com
               </StyledLink>
             </StyledLinksWrapper>
-          </Column>
+          </Column> */}
           <Column>
           <StyledText>
               <Speech size={18} />

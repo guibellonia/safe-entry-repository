@@ -15,7 +15,7 @@ const figtree = Figtree({
 
 export const metadata: Metadata = {
   title: "Four Coding",
-  description: "Construindo as soluções para seus maiores problemas",
+  description: "Equipe campeã de desenvolvimento de software para a EXPOTECH",
 };
 
 export default function RootLayout({

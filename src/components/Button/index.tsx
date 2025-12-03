@@ -10,6 +10,8 @@ export default function Button({
   isLoading,
   disabled,
   onClick,
+  icon,
+  style,
 }: ButtonProps) {
   return (
     <StyledButton
@@ -17,11 +19,15 @@ export default function Button({
       onClick={onClick}
       type={type}
       disabled={disabled}
+      style={style}
     >
       {isLoading ? (
         <StyledLoader icon={"tdesign:load"} fontSize={16} />
       ) : (
-        <StyledText>{text}</StyledText>
+        <>
+          {icon && icon}
+          <StyledText>{text}</StyledText>
+        </>
       )}
     </StyledButton>
   );

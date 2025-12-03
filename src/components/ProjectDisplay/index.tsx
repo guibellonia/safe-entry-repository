@@ -40,13 +40,16 @@ export default function ProjectDisplay({
         <ContentWrapper>
           <Header>
             <TextWrapper>
-              <Title>{tabs[activeTabIndex].icon} {activeTab.title}</Title>
+              <Title>
+                {tabs[activeTabIndex].icon && tabs[activeTabIndex].icon}{" "}
+                {activeTab.title}
+              </Title>
               <Description>{activeTab.description}</Description>
             </TextWrapper>
             <IconWrapper />
           </Header>
 
-          <ImageWrapper>
+          {/* <ImageWrapper>
             <Image
               src={activeTab.img.src}
               alt={`${activeTab.title} Preview`}
@@ -54,7 +57,7 @@ export default function ProjectDisplay({
               width={800}
               height={400}
             />
-          </ImageWrapper>
+          </ImageWrapper> */}
         </ContentWrapper>
       </StyledLink>
     </Container>

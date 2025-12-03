@@ -18,10 +18,10 @@ export const HeroContainer = styled.div`
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-end;
-  gap: 2rem;
+  align-items: center;
+  justify-content: center;
   padding: 1rem;
+  gap: 2rem;
   background: radial-gradient(
     circle at top,
     ${theme.colors.primary},
@@ -32,8 +32,8 @@ export const HeroContainer = styled.div`
 export const TitleWrapper = styled.div`
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
+  align-items: center;
+  text-align: center;
   animation: ${fadeSlideUp} 0.9s ease forwards;
   opacity: 0;
   animation-delay: 0.2s;
@@ -86,5 +86,18 @@ export const StyledHeroSubtitle = styled.p`
   }
   @media ${theme.media.mobile} {
     font-size: 12pt;
+  }
+`;
+
+export const ButtonsWrapper = styled.div`
+  width: 50%;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+  @media ${theme.media.tablet} {
+    width: 100%;
+    flex-direction: column;
+    gap: 0.5rem;
   }
 `;

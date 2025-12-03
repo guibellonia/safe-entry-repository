@@ -7,4 +7,6 @@ export type ButtonProps = {
   isLoading?: boolean;
   disabled?: boolean;
   onClick?: () => void;
+  icon?: React.ReactNode;
+  style?: React.CSSProperties;
 };

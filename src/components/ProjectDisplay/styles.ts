@@ -8,6 +8,8 @@ interface TabItemProps {
 }
 
 export const Container = styled.section`
+  width: 100%;
+  max-width: 1320px;
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
@@ -42,21 +44,21 @@ export const TabItem = styled.li<TabItemProps>`
   }
   &:hover {
     background: ${({ $active }: TabItemProps) =>
-    $active ? theme.colors.primaryHover : theme.colors.backgroundHover};
+      $active ? theme.colors.primaryHover : theme.colors.backgroundHover};
   }
 `;
 
 export const StyledLink = styled(Link)`
+  width: 100%;
   text-decoration: none;
   color: inherit;
   transition: all 0.1s ease;
   &:hover {
     color: ${theme.colors.textMutedHover};
   }
-`
+`;
 
 export const ContentWrapper = styled.div`
-  max-width: 1320px;
   border: 1px solid ${theme.colors.fadedBlack};
   border-radius: 8px;
   background-color: ${theme.colors.background};
@@ -95,9 +97,11 @@ export const Title = styled.div`
 `;
 
 export const Description = styled.p`
+  width: 100%;
   font-family: var(--font-dm-sans);
   color: ${theme.colors.textMuted};
   font-size: 1rem;
+  word-wrap: break-word;
 `;
 
 export const ImageWrapper = styled.div`

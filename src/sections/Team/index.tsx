@@ -29,7 +29,7 @@ const teamTabs: TabItemType[] = [
   },
   {
     "title": "Maurício Hansen",
-    "description": "Product Owner (PO) e Front-End Developer na GOW, Maurício é o equilíbrio perfeito entre estratégia e execução. Já foi 3 vezes pódio na Infoweek — campeão em uma das edições — e garantiu o 1º lugar na Feira de Inovação e Tecnologia do Triângulo Mineiro em 2024. Com visão de produto, liderança e um toque criativo, ele faz ideias saírem do papel e ganharem vida (com estilo).",
+    "description": "Product Owner (PO) na GOW, Maurício é o equilíbrio perfeito entre estratégia e execução. Já foi 3 vezes pódio na Infoweek — campeão em uma das edições — e garantiu o 1º lugar na Feira de Inovação e Tecnologia do Triângulo Mineiro em 2024. Com visão de produto, liderança e um toque criativo, ele faz ideias saírem do papel e ganharem vida (com estilo).",
     "tags": ["Project Owner", "Quality Assurance"],
     "linkedin": "https://www.linkedin.com/in/hansen-simoes/",
     "instagram": "https://www.instagram.com/hansen_simoes/"
@@ -44,7 +44,7 @@ export default function Team() {
       <TitleWrapper>
         <StyledTitle>Nosso time</StyledTitle>
         <StyledSubtitle>
-          Time de desenvolvimento responsável pela FourCoding
+          Equipe de desenvolvimento da faculdade por trás da FourCoding
         </StyledSubtitle>
       </TitleWrapper>
       <TeamDisplay

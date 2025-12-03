@@ -73,8 +73,9 @@ export const StyledLink = styled.a`
   padding: 0.5rem;
   color: ${theme.colors.secondary};
   text-decoration: none;
+  transition: all 0.1s ease;
   &:hover {
-    color: ${theme.colors.textMutedHover};
+    background-color: ${theme.colors.backgroundHover};
   }
 `;
 
