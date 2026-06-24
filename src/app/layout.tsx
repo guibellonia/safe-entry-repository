@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DM_Sans, Figtree } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./global.css";
 import ClientLayout from "./ClientLayout";
 
@@ -33,6 +34,7 @@ export default function RootLayout({
       />
       <body className={`${dmSans.variable} ${figtree.variable}`}>
         <ClientLayout>{children}</ClientLayout>
+        <Analytics />
       </body>
     </html>
   );
